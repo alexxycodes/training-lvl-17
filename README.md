@@ -1,3 +1,3 @@
 # training-lvl-17
 from bridget to merge conflict 
-from br
+from ky
